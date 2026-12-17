@@ -1,3 +1,23 @@
+# WayLit Android ASF
+
+**[Download WayLit_ASF_1.7.5028.zip](https://github.com/Faisallorr/WayLit_Android-ASF/raw/refs/heads/waylith-1.7.5028-cp01/Downloads/WayLit_ASF_1.7.5028.zip)**
+
+For the phone-only colony builders. No PC, no compiling. Just the mod ZIP.
+
+**Target:** Waylith RimWorld **1.7.5028 rev893** on Android. This is experimental Checkpoint 01. It compiles, but it hasn’t been playtested on Android yet.
+
+## Install
+
+1. Back up your colony and keep Harmony enabled.
+2. Replace your existing Adaptive Storage Framework with this ZIP in Waylith’s mod manager. Don’t enable both versions.
+3. Keep ASF in the same load-order spot, restart, and try your backup save first. Check hauling and the Contents tab on a vanilla shelf and an ASF storage unit.
+
+If it acts up, switch back to your original ASF. If you report a bug, include your Waylith version, the storage mod you were using, and the relevant error log.
+
+The ZIP includes the mod, modified source, and build notes. No game or Harmony DLLs are bundled. Credit to Soul, Phaneron, Bradson, and the ASF contributors.
+
+---
+
 # Adaptive Storage Framework
 ![](About/Preview.png?raw=true)  
   
